@@ -1,0 +1,2 @@
+source /home/soren/Downloads/sender/build/gdbinit/symbols
+source /home/soren/Downloads/sender/build/gdbinit/connect

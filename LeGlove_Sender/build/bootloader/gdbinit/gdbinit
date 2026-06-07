@@ -1,0 +1,2 @@
+source /home/soren/Downloads/sender/build/bootloader/gdbinit/symbols
+source /home/soren/Downloads/sender/build/bootloader/gdbinit/connect
